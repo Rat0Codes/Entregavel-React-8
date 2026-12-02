@@ -1,0 +1,5 @@
+import { Link } from 'react-router-dom'
+import Button from '../components/Button.jsx'
+
+function Home() { return <section className="grid items-center gap-12 py-10 sm:py-20 lg:grid-cols-[1.15fr_.85fr]"><div><p className="mb-5 text-sm font-black uppercase tracking-[0.25em] text-violet">Projeto final · React</p><h1 className="max-w-3xl text-5xl font-black leading-[1.02] tracking-tight sm:text-7xl">Conheça o universo <span className="text-violet">Pokémon.</span></h1><p className="mt-6 max-w-xl text-lg leading-8 text-slate-500 dark:text-slate-400">Uma Pokédex editorial para explorar criaturas, descobrir tipos e guardar seus favoritos.</p><Link to="/explorador"><Button className="mt-8">Explorar agora</Button></Link></div><div className="relative grid min-h-80 place-items-center overflow-hidden rounded-[2.5rem] bg-ink p-8"><div className="absolute h-60 w-60 rounded-full bg-violet/50 blur-3xl" /><div className="relative text-[11rem] drop-shadow-2xl">⚡</div><span className="absolute bottom-6 left-6 rounded-full bg-lime px-4 py-2 text-xs font-black uppercase tracking-wider">PokeAPI connected</span></div></section> }
+export default Home
