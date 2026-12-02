@@ -4,18 +4,14 @@ Aplicação React responsiva para explorar Pokémon, consultar dados em uma API 
 
 ## Acesso
 
-- **Deploy:** `COLE_AQUI_O_LINK_DO_DEPLOY`
-- **GitHub:** `COLE_AQUI_O_LINK_DO_REPOSITORIO`
+- **Deploy:** https://pokedex-studio-final.largebrioche3.chatgpt.site
+- **GitHub:** `Entregavel-React-8`
 
 ## Prints de tela
 
-Adicione nesta seção os prints reais do deploy:
+![Tela Desktop](docs/desktop.png)
 
-| Desktop | Mobile |
-| --- | --- |
-| `docs/desktop.png` | `docs/mobile.png` |
-
-Sugestão: use a ferramenta de captura do navegador em uma janela larga e em uma largura aproximada de 390px. Salve os arquivos com esses nomes dentro de `docs/`.
+![Tela Mobile](docs/mobile.png) 
 
 ## Funcionalidades
 
